@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brown8808.github.io/pickle-ai-invite-guide/sitemap.xml
