@@ -1,11 +1,11 @@
 # 피클 AI 초대코드 가이드 (`pickle-ai-invite-guide`)
 
-피클(Pickle) AI 초대코드 `PMN72RDZD4B5`의 가입 방법과 전체 초기화 티켓 받는 조건을 정리한 단일 페이지 가이드입니다.
+피클(Pickle) AI 초대코드 `VT2FVR5K9B2J`의 가입 방법과 전체 초기화 티켓 받는 조건을 정리한 단일 페이지 가이드입니다.
 
 - 게시 페이지: https://brown8808.github.io/pickle-ai-invite-guide/
-- 초대 링크: https://pickle.com/i/PMN72RDZD4B5 (코드 `PMN72RDZD4B5`)
+- 초대 링크: https://pickle.com/i/VT2FVR5K9B2J (코드 `VT2FVR5K9B2J`)
 - 오픈카톡 허브: https://open.kakao.com/o/gh6FNP2i
-- 마지막 확인: 2026-12-24 21:38 KST (초대 페이지 열림 확인)
+- 마지막 확인: 2026-12-26 09:46 KST (초대 페이지 열림 확인 · 남은 자리 5/5장)
 
 ## 구성
 
