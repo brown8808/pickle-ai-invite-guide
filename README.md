@@ -5,13 +5,18 @@
 - 게시 페이지: https://brown8808.github.io/pickle-ai-invite-guide/
 - 초대 링크: https://pickle.com/i/VT2FVR5K9B2J (코드 `VT2FVR5K9B2J`)
 - 오픈카톡 허브: https://open.kakao.com/o/gh6FNP2i
-- 마지막 확인: 2026-12-26 09:46 KST (초대 페이지 열림 확인 · 남은 자리 5/5장)
+- 마지막 확인: 2026-12-26 15:05 KST (초대 페이지 열림 확인 · 남은 자리 5/5장, 14:57 KST 기준)
 
 ## 구성
 
-- `index.html` — 반응형 단일 HTML 가이드 (메타 설명·Open Graph·원클릭 코드/링크 복사 버튼 포함)
+- `index.html` — 반응형 단일 HTML 가이드
+  - 메타 설명·Open Graph(article, `og:image` 1200×630)·Twitter 카드(`summary_large_image`)
+  - JSON-LD: `WebSite` + `Article` + `FAQPage`(8문항) + `HowTo`(4단계)
+  - 본문 4섹션(초대장·초대코드 차이 / AI 비서 추천 기준 / 후기·많이 맡기는 일 / 링크 마감 시 대처) + FAQ 8문항
+  - 원클릭 코드/링크 복사 버튼
+- `og-image.png` · `og-image.svg` — 1200×630 공유 카드 이미지
 - `robots.txt` — 검색 색인 허용 + sitemap 지정
-- `sitemap.xml` — 페이지 색인용 sitemap
+- `sitemap.xml` — 페이지 색인용 sitemap (`lastmod` 2026-12-26)
 
 ## 고지
 
